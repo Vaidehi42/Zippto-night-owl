@@ -10,7 +10,7 @@ India AI Open, Round 2, Data Analyst (Build). Should Zippto keep / scale midnigh
 - **`queries.sql`** — SQL equivalents of all 12 questions (PostgreSQL-flavoured), for a cleaned `orders_clean` table.
 - **`cfo_memo.md`** — the 1-page CFO memo (also folded into `report.pdf`, Section 6).
 - **`ai_judgment.md`** — where AI helped, how it was checked, and one place it was wrong (also folded into `report.pdf`, Section 7).
-- **`data/powerbi/`** — flat CSV exports for the Power BI dashboard (M5): order-level fact table since launch (with margin fields), refunds, store-night cost table, weekly experiment summary, and the per-city night-margin summary.
+- **`data/dashboard/`** — flat CSV exports for the Power BI dashboard (M5): order-level fact table since launch (with margin fields), refunds, store-night cost table, weekly experiment summary, and the per-city night-margin summary.
 
 ## Headline finding
 
@@ -18,8 +18,7 @@ Night delivery is margin-negative today (−₹21.52/order vs +₹97.17/order in
 
 ## Reproducing
 
-The notebook expects `orders.csv`, `customers.csv`, `stores.csv`, `riders.csv`, `experiment_assignment.csv`, `cost_rider_by_hour.csv` and `cost_sheet.json` in the same folder (included in this repo). Run top to bottom; it writes the Power BI CSVs to `data/powerbi/` as its last step.
+The notebook expects `orders.csv`, `customers.csv`, `stores.csv`, `riders.csv`, `experiment_assignment.csv`, `cost_rider_by_hour.csv` and `cost_sheet.json` in the same folder (included in this repo). Run top to bottom; it writes the Power BI CSVs to `data/dashboard/` as its last step.
 
 ## Dashboard (M5)
-
-Built in Power BI from the CSVs in `data/powerbi/`. [Add your published Power BI link here once you've built and published it.]
+Built in Streamlit from the CSVs in `data/dashboard/`. Live dashboard: https://zippto-night-owl-hwym9ftrputzf5srs5zcpn.streamlit.app/
